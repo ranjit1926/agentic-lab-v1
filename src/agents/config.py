@@ -1,0 +1,8 @@
+import os
+
+GOOGLE_CLOUD_PROJECT = os.getenv("GOOGLE_CLOUD_PROJECT")
+GOOGLE_CLOUD_LOCATION = os.getenv("GOOGLE_CLOUD_LOCATION", "global")
+
+GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-3.5-flash")
+FLASH_MODEL = os.getenv("FLASH_MODEL", GEMINI_MODEL)
+PRO_MODEL = os.getenv("PRO_MODEL", GEMINI_MODEL)
